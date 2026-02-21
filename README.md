@@ -1,0 +1,1 @@
+# exam-ready-physics-class-12th
